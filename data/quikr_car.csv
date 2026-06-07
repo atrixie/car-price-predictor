@@ -1,0 +1,770 @@
+name,company,year,Price,kms_driven,fuel_type
+Maruti Suzuki Swift,Maruti,2019,550000,22000,Petrol
+Maruti Suzuki Alto,Maruti,2018,300000,30000,Petrol
+Hyundai Creta,Hyundai,2020,1200000,15000,Diesel
+Hyundai Verna,Hyundai,2017,750000,45000,Diesel
+Maruti Suzuki Dzire,Maruti,2019,650000,25000,Petrol
+Maruti Suzuki Wagon R,Maruti,2018,450000,35000,Petrol
+Tata Nexon,Tata,2020,900000,20000,Petrol
+Tata Tiago,Tata,2019,500000,28000,Petrol
+Tata Harrier,Tata,2020,1500000,12000,Diesel
+Mahindra Scorpio,Mahindra,2018,1100000,40000,Diesel
+Mahindra XUV300,Mahindra,2019,950000,22000,Diesel
+Mahindra Bolero,Mahindra,2017,650000,60000,Diesel
+Hyundai i20,Hyundai,2019,750000,25000,Petrol
+Hyundai Grand i10,Hyundai,2018,500000,35000,Petrol
+Maruti Suzuki Baleno,Maruti,2019,700000,20000,Petrol
+Toyota Innova Crysta,Toyota,2019,1800000,30000,Diesel
+Toyota Fortuner,Toyota,2020,3200000,15000,Diesel
+Toyota Etios,Toyota,2017,500000,50000,Petrol
+Toyota Camry,Toyota,2018,2500000,25000,Petrol
+Honda City,Honda,2019,1100000,28000,Petrol
+Honda Amaze,Honda,2018,650000,40000,Petrol
+Honda Jazz,Honda,2017,550000,55000,Petrol
+Honda WR-V,Honda,2019,800000,30000,Petrol
+Honda Civic,Honda,2019,1800000,18000,Petrol
+Ford Ecosport,Ford,2018,750000,45000,Petrol
+Ford Figo,Ford,2017,450000,60000,Petrol
+Ford Aspire,Ford,2019,650000,30000,Petrol
+Ford Endeavour,Ford,2020,3500000,10000,Diesel
+Renault Kwid,Renault,2018,350000,40000,Petrol
+Renault Duster,Renault,2017,700000,60000,Diesel
+Renault Triber,Renault,2019,600000,25000,Petrol
+Volkswagen Polo,Volkswagen,2018,650000,38000,Petrol
+Volkswagen Vento,Volkswagen,2017,700000,55000,Petrol
+Volkswagen Ameo,Volkswagen,2018,600000,42000,Petrol
+Skoda Rapid,Skoda,2018,800000,35000,Petrol
+Skoda Octavia,Skoda,2019,1700000,20000,Petrol
+Skoda Superb,Skoda,2020,2800000,12000,Petrol
+BMW 3 Series,BMW,2019,3500000,20000,Petrol
+BMW 5 Series,BMW,2020,5500000,10000,Petrol
+BMW X1,BMW,2019,3800000,18000,Diesel
+Mercedes-Benz C-Class,Mercedes,2019,4000000,15000,Petrol
+Mercedes-Benz E-Class,Mercedes,2020,6000000,8000,Petrol
+Audi A4,Audi,2019,3700000,18000,Petrol
+Audi A6,Audi,2020,5500000,10000,Petrol
+Audi Q3,Audi,2019,3500000,20000,Diesel
+Maruti Suzuki Vitara Brezza,Maruti,2019,850000,22000,Diesel
+Maruti Suzuki Ertiga,Maruti,2018,800000,40000,Petrol
+Maruti Suzuki Celerio,Maruti,2018,400000,35000,Petrol
+Maruti Suzuki S-Presso,Maruti,2019,400000,20000,Petrol
+Hyundai Venue,Hyundai,2020,900000,15000,Petrol
+Hyundai Aura,Hyundai,2020,650000,12000,Petrol
+Hyundai Santro,Hyundai,2019,450000,28000,Petrol
+Tata Altroz,Tata,2020,700000,15000,Petrol
+Tata Tigor,Tata,2019,600000,25000,Petrol
+Tata Hexa,Tata,2018,1300000,50000,Diesel
+Mahindra Thar,Mahindra,2020,1400000,10000,Petrol
+Mahindra Marazzo,Mahindra,2019,1200000,22000,Diesel
+Mahindra KUV100,Mahindra,2018,450000,40000,Petrol
+Toyota Yaris,Toyota,2019,900000,30000,Petrol
+Toyota Glanza,Toyota,2019,700000,22000,Petrol
+Honda CR-V,Honda,2018,2200000,45000,Petrol
+Ford Freestyle,Ford,2018,550000,40000,Petrol
+Renault Captur,Renault,2018,900000,35000,Diesel
+Volkswagen T-Roc,Volkswagen,2020,2100000,8000,Petrol
+Maruti Suzuki XL6,Maruti,2019,1100000,18000,Petrol
+Maruti Suzuki Ignis,Maruti,2018,500000,35000,Petrol
+Maruti Suzuki Ciaz,Maruti,2018,800000,42000,Petrol
+Hyundai Elantra,Hyundai,2018,1500000,38000,Petrol
+Hyundai Tucson,Hyundai,2019,2200000,20000,Diesel
+Tata Zest,Tata,2017,400000,65000,Diesel
+Tata Bolt,Tata,2016,300000,80000,Petrol
+Mahindra TUV300,Mahindra,2017,650000,70000,Diesel
+Mahindra Xylo,Mahindra,2016,500000,90000,Diesel
+Toyota Corolla Altis,Toyota,2017,1200000,60000,Petrol
+Toyota Etios Liva,Toyota,2016,350000,80000,Petrol
+Honda Brio,Honda,2015,300000,95000,Petrol
+Ford Fiesta,Ford,2015,350000,100000,Petrol
+Renault Scala,Renault,2014,300000,110000,Petrol
+Volkswagen Jetta,Volkswagen,2015,800000,85000,Diesel
+Maruti Suzuki Ritz,Maruti,2014,250000,100000,Petrol
+Maruti Suzuki Swift Dzire,Maruti,2015,400000,80000,Petrol
+Maruti Suzuki Omni,Maruti,2013,150000,120000,Petrol
+Hyundai Xcent,Hyundai,2014,300000,110000,Petrol
+Hyundai Eon,Hyundai,2015,250000,100000,Petrol
+Tata Indigo,Tata,2012,150000,150000,Diesel
+Tata Sumo,Tata,2011,200000,180000,Diesel
+Mahindra Quanto,Mahindra,2014,350000,120000,Diesel
+Mahindra Verito,Mahindra,2013,300000,130000,Diesel
+Toyota Qualis,Toyota,2008,150000,200000,Diesel
+Honda Accord,Honda,2010,400000,150000,Petrol
+Ford Ikon,Ford,2009,150000,180000,Petrol
+Maruti Suzuki 800,Maruti,2005,50000,200000,Petrol
+Maruti Suzuki Zen,Maruti,2003,40000,250000,Petrol
+Hyundai Accent,Hyundai,2005,80000,220000,Petrol
+Tata Indica,Tata,2008,100000,200000,Petrol
+Tata Nano,Tata,2012,100000,80000,Petrol
+Maruti Suzuki S-Cross,Maruti,2017,700000,55000,Diesel
+Mahindra Ssangyong Rexton,Mahindra,2015,1200000,80000,Diesel
+Honda Mobilio,Honda,2014,500000,100000,Petrol
+Maruti Suzuki Gypsy,Maruti,2015,450000,80000,Petrol
+Force Motors Force One,Force,2014,800000,90000,Diesel
+Maruti Suzuki Eeco,Maruti,2018,400000,50000,Petrol
+Tata Winger,Tata,2017,800000,60000,Diesel
+Mahindra Jeep,Mahindra,2010,300000,150000,Diesel
+ICML Extreme,ICML,2012,300000,120000,Diesel
+Premier Rio,Premier,2011,200000,140000,Petrol
+Maruti Suzuki A-Star,Maruti,2013,200000,110000,Petrol
+Mahindra XUV500,Mahindra,2018,1300000,35000,Diesel
+Mahindra XUV500,Mahindra,2019,1500000,25000,Diesel
+Mahindra XUV500,Mahindra,2017,1100000,50000,Diesel
+Hyundai Creta,Hyundai,2018,1000000,35000,Petrol
+Hyundai Creta,Hyundai,2019,1300000,20000,Diesel
+Maruti Suzuki Swift,Maruti,2017,450000,50000,Petrol
+Maruti Suzuki Swift,Maruti,2016,400000,60000,Petrol
+Maruti Suzuki Alto,Maruti,2017,250000,45000,Petrol
+Maruti Suzuki Alto,Maruti,2016,200000,55000,Petrol
+Tata Nexon,Tata,2018,750000,30000,Petrol
+Tata Nexon,Tata,2019,1000000,18000,Diesel
+Hyundai Verna,Hyundai,2018,850000,40000,Petrol
+Hyundai Verna,Hyundai,2016,600000,60000,Petrol
+Hyundai i20,Hyundai,2018,650000,35000,Petrol
+Hyundai i20,Hyundai,2017,550000,45000,Petrol
+Maruti Suzuki Baleno,Maruti,2018,600000,30000,Petrol
+Maruti Suzuki Baleno,Maruti,2017,500000,40000,Petrol
+Toyota Fortuner,Toyota,2018,2800000,25000,Diesel
+Toyota Fortuner,Toyota,2017,2500000,35000,Diesel
+Toyota Innova Crysta,Toyota,2018,1600000,40000,Diesel
+Toyota Innova Crysta,Toyota,2017,1400000,50000,Diesel
+Honda City,Honda,2017,900000,40000,Petrol
+Honda City,Honda,2018,1000000,30000,Petrol
+Honda Amaze,Honda,2017,500000,50000,Petrol
+Honda Amaze,Honda,2016,400000,60000,Petrol
+BMW 3 Series,BMW,2017,2800000,30000,Petrol
+BMW 3 Series,BMW,2018,3200000,25000,Petrol
+Mercedes-Benz C-Class,Mercedes,2018,3500000,25000,Petrol
+Mercedes-Benz C-Class,Mercedes,2017,3000000,35000,Petrol
+Audi A4,Audi,2017,3000000,30000,Petrol
+Audi A4,Audi,2018,3500000,22000,Petrol
+Ford Ecosport,Ford,2017,650000,55000,Petrol
+Ford Ecosport,Ford,2019,850000,25000,Petrol
+Renault Kwid,Renault,2017,300000,50000,Petrol
+Renault Kwid,Renault,2019,400000,25000,Petrol
+Volkswagen Polo,Volkswagen,2017,550000,45000,Petrol
+Volkswagen Polo,Volkswagen,2019,700000,25000,Petrol
+Skoda Rapid,Skoda,2017,700000,45000,Petrol
+Skoda Rapid,Skoda,2019,900000,22000,Petrol
+Maruti Suzuki Vitara Brezza,Maruti,2017,750000,40000,Diesel
+Maruti Suzuki Vitara Brezza,Maruti,2018,850000,30000,Petrol
+Hyundai Venue,Hyundai,2019,800000,22000,Petrol
+Hyundai Venue,Hyundai,2020,950000,12000,Petrol
+Tata Altroz,Tata,2019,650000,18000,Petrol
+Tata Altroz,Tata,2020,750000,12000,Petrol
+Mahindra Thar,Mahindra,2019,1300000,15000,Petrol
+Mahindra Thar,Mahindra,2020,1500000,8000,Petrol
+Toyota Glanza,Toyota,2020,750000,12000,Petrol
+Toyota Yaris,Toyota,2018,850000,40000,Petrol
+Honda WR-V,Honda,2018,700000,40000,Petrol
+Honda WR-V,Honda,2017,600000,50000,Petrol
+Maruti Suzuki XL6,Maruti,2020,1200000,12000,Petrol
+Maruti Suzuki Ertiga,Maruti,2017,700000,60000,Petrol
+Maruti Suzuki Ertiga,Maruti,2019,900000,25000,Petrol
+Tata Harrier,Tata,2019,1300000,18000,Diesel
+Tata Harrier,Tata,2020,1600000,10000,Diesel
+Hyundai Aura,Hyundai,2020,700000,10000,Petrol
+Hyundai Santro,Hyundai,2018,400000,40000,Petrol
+Renault Triber,Renault,2020,650000,15000,Petrol
+Volkswagen Ameo,Volkswagen,2017,500000,55000,Diesel
+Skoda Octavia,Skoda,2018,1500000,25000,Petrol
+BMW X1,BMW,2020,4000000,12000,Diesel
+Mercedes-Benz E-Class,Mercedes,2019,5500000,12000,Petrol
+Audi Q3,Audi,2018,3200000,25000,Diesel
+Maruti Suzuki Ciaz,Maruti,2017,700000,50000,Petrol
+Mahindra XUV300,Mahindra,2020,1100000,12000,Petrol
+Tata Tiago,Tata,2020,600000,12000,Petrol
+Tata Tiago,Tata,2018,450000,35000,Petrol
+Tata Tigor,Tata,2018,500000,35000,Petrol
+Mahindra Scorpio,Mahindra,2019,1300000,30000,Diesel
+Mahindra Scorpio,Mahindra,2017,1000000,50000,Diesel
+Hyundai Grand i10,Hyundai,2017,450000,50000,Petrol
+Hyundai Grand i10,Hyundai,2019,550000,22000,Petrol
+Maruti Suzuki Wagon R,Maruti,2017,400000,50000,Petrol
+Maruti Suzuki Wagon R,Maruti,2019,500000,22000,Petrol
+Maruti Suzuki Dzire,Maruti,2017,550000,50000,Petrol
+Maruti Suzuki Dzire,Maruti,2018,600000,35000,Petrol
+Maruti Suzuki Celerio,Maruti,2017,350000,50000,Petrol
+Maruti Suzuki S-Presso,Maruti,2019,400000,20000,Petrol
+Maruti Suzuki S-Presso,Maruti,2020,450000,12000,Petrol
+Mahindra Bolero,Mahindra,2018,750000,50000,Diesel
+Mahindra Bolero,Mahindra,2019,850000,35000,Diesel
+Toyota Etios,Toyota,2018,550000,45000,Petrol
+Toyota Etios,Toyota,2019,600000,30000,Petrol
+Hyundai Verna,Hyundai,2020,1300000,18000,Petrol
+Hyundai Verna,Hyundai,2019,1100000,25000,Diesel
+Maruti Suzuki Celerio,Maruti,2019,450000,28000,Petrol
+Maruti Suzuki Dzire,Maruti,2020,750000,15000,Petrol
+Tata Tigor,Tata,2020,700000,15000,Petrol
+Tata Tiago,Tata,2017,400000,45000,Petrol
+Ford Figo,Ford,2018,500000,50000,Petrol
+Ford Aspire,Ford,2018,600000,40000,Petrol
+Volkswagen Ameo,Volkswagen,2019,650000,30000,Petrol
+Volkswagen Vento,Volkswagen,2018,800000,40000,Petrol
+Renault Duster,Renault,2019,900000,25000,Petrol
+Hyundai Elantra,Hyundai,2019,1700000,22000,Petrol
+Hyundai Tucson,Hyundai,2020,2500000,12000,Petrol
+Skoda Superb,Skoda,2019,2500000,20000,Petrol
+BMW 5 Series,BMW,2019,5000000,15000,Petrol
+Mercedes-Benz E-Class,Mercedes,2018,5000000,22000,Petrol
+Audi A6,Audi,2019,5000000,15000,Petrol
+Ford Endeavour,Ford,2019,3200000,18000,Diesel
+Honda Civic,Honda,2018,1500000,28000,Petrol
+Honda Accord,Honda,2012,500000,130000,Petrol
+Honda CR-V,Honda,2019,2500000,22000,Petrol
+Toyota Camry,Toyota,2019,2800000,18000,Petrol
+Tata Harrier,Tata,2018,1100000,30000,Diesel
+Mahindra Marazzo,Mahindra,2018,1000000,35000,Diesel
+Hyundai Xcent,Hyundai,2017,400000,70000,Petrol
+Hyundai Xcent,Hyundai,2018,450000,50000,Petrol
+Maruti Suzuki Eeco,Maruti,2017,300000,80000,Petrol
+Maruti Suzuki Eeco,Maruti,2019,450000,30000,Petrol
+Tata Indica,Tata,2010,80000,200000,Petrol
+Tata Indica,Tata,2011,100000,150000,Diesel
+Maruti Suzuki Omni,Maruti,2012,120000,140000,Petrol
+Maruti Suzuki Omni,Maruti,2015,180000,100000,Petrol
+Hyundai Eon,Hyundai,2016,300000,80000,Petrol
+Hyundai Eon,Hyundai,2017,350000,60000,Petrol
+Maruti Suzuki Alto 800,Maruti,2017,220000,50000,Petrol
+Maruti Suzuki Alto 800,Maruti,2019,300000,25000,Petrol
+Maruti Suzuki Alto K10,Maruti,2017,280000,45000,Petrol
+Maruti Suzuki Alto K10,Maruti,2019,380000,20000,Petrol
+Tata Nano,Tata,2015,150000,60000,Petrol
+Mahindra KUV100,Mahindra,2017,400000,55000,Petrol
+Mahindra KUV100,Mahindra,2019,500000,30000,Petrol
+Hyundai Grand i10 Nios,Hyundai,2019,600000,22000,Petrol
+Hyundai Grand i10 Nios,Hyundai,2020,700000,12000,Petrol
+Hyundai Santro,Hyundai,2020,500000,15000,Petrol
+Maruti Suzuki S-Presso,Maruti,2020,450000,15000,Petrol
+Mahindra Bolero,Mahindra,2016,500000,90000,Diesel
+Tata Hexa,Tata,2017,1100000,70000,Diesel
+Tata Hexa,Tata,2019,1400000,35000,Diesel
+Toyota Corolla Altis,Toyota,2018,1400000,45000,Petrol
+Toyota Corolla Altis,Toyota,2019,1600000,30000,Petrol
+Volkswagen Polo,Volkswagen,2016,500000,70000,Petrol
+Honda Jazz,Honda,2018,600000,40000,Petrol
+Honda Jazz,Honda,2019,700000,28000,Petrol
+Maruti Suzuki Ignis,Maruti,2017,450000,55000,Petrol
+Maruti Suzuki Ignis,Maruti,2019,550000,25000,Petrol
+Renault Captur,Renault,2019,1000000,25000,Petrol
+Volkswagen T-Roc,Volkswagen,2019,1900000,12000,Petrol
+Tata Zest,Tata,2018,500000,50000,Diesel
+Tata Bolt,Tata,2017,350000,70000,Petrol
+Mahindra TUV300,Mahindra,2018,700000,50000,Diesel
+Mahindra TUV300,Mahindra,2019,800000,35000,Diesel
+Mahindra Xylo,Mahindra,2017,600000,80000,Diesel
+Mahindra Xylo,Mahindra,2018,700000,70000,Diesel
+Mahindra Quanto,Mahindra,2013,300000,150000,Diesel
+Mahindra Quanto,Mahindra,2015,400000,100000,Diesel
+Mahindra Verito,Mahindra,2014,350000,120000,Diesel
+Mahindra Verito,Mahindra,2015,400000,100000,Diesel
+Maruti Suzuki Ritz,Maruti,2015,300000,80000,Petrol
+Maruti Suzuki Ritz,Maruti,2016,350000,70000,Petrol
+Maruti Suzuki Swift Dzire,Maruti,2016,450000,70000,Petrol
+Maruti Suzuki Swift Dzire,Maruti,2017,500000,55000,Petrol
+Ford Fiesta,Ford,2014,300000,120000,Petrol
+Ford Fiesta,Ford,2016,400000,80000,Petrol
+Ford Ikon,Ford,2010,200000,150000,Petrol
+Ford Ikon,Ford,2012,250000,120000,Petrol
+Renault Scala,Renault,2013,250000,130000,Petrol
+Volkswagen Jetta,Volkswagen,2014,700000,100000,Petrol
+Volkswagen Jetta,Volkswagen,2016,900000,70000,Diesel
+Honda Brio,Honda,2014,250000,110000,Petrol
+Honda Brio,Honda,2016,350000,70000,Petrol
+Honda Mobilio,Honda,2015,600000,80000,Petrol
+Honda Mobilio,Honda,2016,650000,70000,Petrol
+Mahindra Ssangyong Rexton,Mahindra,2014,1000000,100000,Diesel
+Mahindra Ssangyong Rexton,Mahindra,2016,1400000,60000,Diesel
+Maruti Suzuki Gypsy,Maruti,2014,400000,100000,Petrol
+Maruti Suzuki Gypsy,Maruti,2016,500000,70000,Petrol
+Maruti Suzuki Ciaz,Maruti,2019,900000,25000,Petrol
+Maruti Suzuki Ciaz,Maruti,2020,1000000,15000,Petrol
+Hyundai Creta,Hyundai,2016,850000,60000,Petrol
+Hyundai Creta,Hyundai,2017,900000,50000,Diesel
+Maruti Suzuki Swift,Maruti,2015,350000,80000,Petrol
+Maruti Suzuki Swift,Maruti,2014,300000,100000,Petrol
+Maruti Suzuki Alto,Maruti,2015,200000,80000,Petrol
+Maruti Suzuki Alto,Maruti,2014,180000,100000,Petrol
+Hyundai i20,Hyundai,2016,500000,60000,Petrol
+Hyundai i20,Hyundai,2015,450000,80000,Petrol
+Maruti Suzuki Baleno,Maruti,2016,450000,60000,Petrol
+Maruti Suzuki Baleno,Maruti,2015,400000,80000,Petrol
+Honda City,Honda,2016,800000,50000,Petrol
+Honda City,Honda,2015,700000,70000,Petrol
+Honda Amaze,Honda,2015,400000,80000,Petrol
+Honda Amaze,Honda,2014,350000,100000,Petrol
+Toyota Etios,Toyota,2015,400000,80000,Petrol
+Toyota Etios,Toyota,2014,350000,100000,Petrol
+Toyota Innova,Toyota,2014,1100000,80000,Diesel
+Toyota Innova,Toyota,2015,1300000,60000,Diesel
+Toyota Fortuner,Toyota,2016,2300000,50000,Diesel
+Toyota Fortuner,Toyota,2015,2000000,70000,Diesel
+BMW 3 Series,BMW,2016,2500000,40000,Petrol
+BMW 3 Series,BMW,2015,2200000,50000,Petrol
+BMW X1,BMW,2018,3500000,28000,Diesel
+BMW X1,BMW,2017,3000000,40000,Diesel
+Mercedes-Benz C-Class,Mercedes,2016,2800000,45000,Petrol
+Mercedes-Benz C-Class,Mercedes,2015,2500000,60000,Petrol
+Audi A4,Audi,2016,2700000,40000,Petrol
+Audi A4,Audi,2015,2400000,50000,Petrol
+Audi Q3,Audi,2017,3000000,35000,Diesel
+Audi Q3,Audi,2016,2800000,45000,Diesel
+Ford Ecosport,Ford,2016,600000,60000,Petrol
+Ford Ecosport,Ford,2015,500000,80000,Petrol
+Renault Kwid,Renault,2016,280000,60000,Petrol
+Renault Kwid,Renault,2015,250000,80000,Petrol
+Skoda Rapid,Skoda,2016,650000,50000,Petrol
+Skoda Rapid,Skoda,2015,550000,70000,Petrol
+Skoda Octavia,Skoda,2017,1400000,35000,Petrol
+Skoda Octavia,Skoda,2016,1200000,50000,Petrol
+Tata Nexon,Tata,2017,650000,40000,Petrol
+Tata Nexon,Tata,2016,550000,55000,Petrol
+Mahindra XUV500,Mahindra,2016,900000,70000,Diesel
+Mahindra XUV500,Mahindra,2015,800000,90000,Diesel
+Mahindra XUV300,Mahindra,2018,850000,35000,Petrol
+Mahindra XUV300,Mahindra,2017,750000,50000,Petrol
+Tata Tiago,Tata,2016,350000,70000,Petrol
+Tata Tigor,Tata,2017,450000,55000,Petrol
+Hyundai Venue,Hyundai,2018,750000,30000,Petrol
+Tata Altroz,Tata,2018,600000,30000,Petrol
+Maruti Suzuki Vitara Brezza,Maruti,2016,700000,50000,Diesel
+Maruti Suzuki Vitara Brezza,Maruti,2015,600000,70000,Diesel
+Maruti Suzuki Ertiga,Maruti,2016,650000,70000,Petrol
+Maruti Suzuki Ertiga,Maruti,2015,550000,90000,Petrol
+Toyota Yaris,Toyota,2017,800000,50000,Petrol
+Toyota Glanza,Toyota,2018,650000,30000,Petrol
+Honda WR-V,Honda,2016,550000,60000,Petrol
+Mahindra Thar,Mahindra,2018,1100000,25000,Petrol
+Mahindra Scorpio,Mahindra,2016,900000,70000,Diesel
+Maruti Suzuki XL6,Maruti,2018,1000000,22000,Petrol
+Hyundai Grand i10,Hyundai,2016,400000,70000,Petrol
+Hyundai Aura,Hyundai,2019,600000,18000,Petrol
+Renault Triber,Renault,2018,550000,30000,Petrol
+Maruti Suzuki Wagon R,Maruti,2016,350000,70000,Petrol
+Maruti Suzuki Dzire,Maruti,2016,500000,60000,Petrol
+Maruti Suzuki Celerio,Maruti,2016,300000,60000,Petrol
+Hyundai Creta,Hyundai,2015,700000,80000,Petrol
+Hyundai Verna,Hyundai,2015,550000,80000,Petrol
+Hyundai i20,Hyundai,2014,400000,100000,Petrol
+Maruti Suzuki Swift,Maruti,2013,250000,120000,Petrol
+Maruti Suzuki Alto,Maruti,2013,150000,120000,Petrol
+Honda City,Honda,2014,600000,90000,Petrol
+Toyota Innova,Toyota,2012,800000,120000,Diesel
+Mahindra Scorpio,Mahindra,2014,700000,120000,Diesel
+Hyundai Grand i10,Hyundai,2015,380000,90000,Petrol
+Maruti Suzuki Baleno,Maruti,2014,380000,100000,Petrol
+Tata Nexon,Tata,2015,500000,80000,Petrol
+Ford Ecosport,Ford,2014,450000,100000,Petrol
+Renault Duster,Renault,2014,550000,120000,Diesel
+Volkswagen Polo,Volkswagen,2014,450000,110000,Petrol
+Skoda Rapid,Skoda,2014,500000,100000,Petrol
+Mahindra XUV500,Mahindra,2014,700000,110000,Diesel
+Honda Amaze,Honda,2013,300000,120000,Petrol
+Maruti Suzuki Ertiga,Maruti,2014,500000,120000,Petrol
+Toyota Etios,Toyota,2013,300000,120000,Petrol
+Tata Manza,Tata,2012,200000,150000,Diesel
+Maruti Suzuki A-Star,Maruti,2012,180000,140000,Petrol
+Hyundai Accent,Hyundai,2008,120000,180000,Petrol
+Tata Sumo Victa,Tata,2010,250000,160000,Diesel
+Mahindra Commander,Mahindra,2008,200000,200000,Diesel
+Toyota Qualis,Toyota,2005,100000,250000,Diesel
+Maruti Suzuki Zen Estilo,Maruti,2010,180000,150000,Petrol
+Hyundai Santro Xing,Hyundai,2010,180000,150000,Petrol
+Tata Indica V2,Tata,2013,180000,130000,Diesel
+Tata Indigo Marina,Tata,2010,150000,180000,Diesel
+Mahindra Logan,Mahindra,2010,200000,160000,Diesel
+Ford Fusion,Ford,2008,150000,180000,Petrol
+Renault Logan,Renault,2010,200000,160000,Diesel
+Volkswagen Passat,Volkswagen,2012,800000,100000,Diesel
+Skoda Fabia,Skoda,2012,250000,120000,Petrol
+Skoda Laura,Skoda,2012,500000,100000,Diesel
+BMW 7 Series,BMW,2015,3500000,50000,Petrol
+Mercedes-Benz S-Class,Mercedes,2017,6000000,40000,Petrol
+Audi Q5,Audi,2017,3500000,40000,Diesel
+Audi Q7,Audi,2018,4500000,30000,Diesel
+Audi Q7,Audi,2019,5000000,20000,Diesel
+Jeep Compass,Jeep,2018,1800000,35000,Diesel
+Jeep Compass,Jeep,2019,2000000,25000,Diesel
+Jeep Wrangler,Jeep,2019,5000000,20000,Petrol
+Fiat Punto,Fiat,2014,300000,90000,Petrol
+Fiat Linea,Fiat,2013,280000,100000,Petrol
+Mitsubishi Pajero,Mitsubishi,2014,1500000,80000,Diesel
+Mitsubishi Outlander,Mitsubishi,2018,2500000,40000,Petrol
+Isuzu D-Max,Isuzu,2017,1200000,60000,Diesel
+Isuzu MU-X,Isuzu,2018,1800000,45000,Diesel
+MG Hector,MG,2019,1500000,25000,Petrol
+MG Hector Plus,MG,2020,1800000,15000,Petrol
+Kia Seltos,Kia,2019,1200000,22000,Petrol
+Kia Sonet,Kia,2020,900000,15000,Petrol
+Kia Carnival,Kia,2020,2500000,12000,Diesel
+Lexus ES,Lexus,2019,5500000,15000,Petrol
+Volvo XC60,Volvo,2018,3500000,28000,Diesel
+Volvo XC90,Volvo,2019,5500000,18000,Diesel
+Land Rover Range Rover Evoque,Land Rover,2018,4500000,30000,Diesel
+Land Rover Discovery Sport,Land Rover,2017,4000000,40000,Diesel
+Jaguar XF,Jaguar,2017,3500000,35000,Petrol
+Jaguar XE,Jaguar,2018,3200000,30000,Petrol
+Porsche Cayenne,Porsche,2018,8500000,20000,Petrol
+Porsche Macan,Porsche,2019,7000000,15000,Petrol
+Mini Cooper,Mini,2018,3500000,25000,Petrol
+Rolls-Royce Ghost,Rolls-Royce,2018,25000000,8000,Petrol
+Bentley Continental,Bentley,2017,18000000,15000,Petrol
+Lamborghini Huracan,Lamborghini,2018,30000000,5000,Petrol
+Ferrari 488,Ferrari,2018,35000000,3000,Petrol
+Maserati Ghibli,Maserati,2018,9500000,15000,Petrol
+Aston Martin V8 Vantage,Aston Martin,2018,15000000,8000,Petrol
+McLaren 570S,McLaren,2018,20000000,5000,Petrol
+Datsun Redi-GO,Datsun,2017,250000,50000,Petrol
+Datsun GO,Datsun,2016,220000,60000,Petrol
+Datsun GO Plus,Datsun,2017,280000,55000,Petrol
+Chevrolet Beat,Chevrolet,2015,200000,80000,Petrol
+Chevrolet Spark,Chevrolet,2014,180000,90000,Petrol
+Chevrolet Cruze,Chevrolet,2014,400000,100000,Diesel
+Chevrolet Enjoy,Chevrolet,2015,350000,90000,Diesel
+Chevrolet Sail,Chevrolet,2014,280000,100000,Petrol
+Fiat Avventura,Fiat,2015,320000,80000,Petrol
+Fiat Avventura,2016,350000,70000,Petrol
+Hindustan Motors Ambassador,Hindustan,2010,150000,150000,Diesel
+Hindustan Motors Contessa,Hindustan,2005,100000,200000,Diesel
+Maruti Suzuki Eeco,Maruti,2015,220000,100000,Petrol
+Tata Sumo Gold,Tata,2014,300000,120000,Diesel
+Mahindra Supro,Mahindra,2015,300000,100000,Diesel
+Ashok Leyland Stile,Ashok Leyland,2014,400000,100000,Diesel
+Force Motors Traveller,Force,2016,800000,80000,Diesel
+Toyota Etios Cross,Toyota,2015,400000,80000,Petrol
+Hyundai Eon Era,Hyundai,2014,200000,100000,Petrol
+Maruti Suzuki Omni E,Maruti,2012,100000,150000,Petrol
+Tata Nano Twist,Tata,2014,120000,80000,Petrol
+Tata Nano GenX,Tata,2015,130000,70000,Petrol
+Mahindra e2o,Mahindra,2015,250000,60000,Electric
+Mahindra eVerito,Mahindra,2017,500000,40000,Electric
+Tata Tiago EV,Tata,2020,900000,10000,Electric
+Tata Nexon EV,Tata,2020,1400000,10000,Electric
+Hyundai Kona Electric,Hyundai,2019,2300000,15000,Electric
+MG ZS EV,MG,2020,2200000,12000,Electric
+Maruti Suzuki Wagon R Stingray,Maruti,2015,380000,80000,Petrol
+Maruti Suzuki A-Star AT,Maruti,2013,200000,110000,Petrol
+Hyundai i20 Active,Hyundai,2016,550000,60000,Petrol
+Hyundai i20 Magna,Hyundai,2017,600000,45000,Petrol
+Hyundai i20 Sportz,Hyundai,2018,700000,30000,Petrol
+Hyundai i20 Asta,Hyundai,2019,800000,22000,Petrol
+Maruti Suzuki Baleno Alpha,Maruti,2018,650000,35000,Petrol
+Maruti Suzuki Baleno Delta,Maruti,2017,550000,45000,Petrol
+Maruti Suzuki Swift VDI,Maruti,2017,500000,50000,Diesel
+Maruti Suzuki Swift VXI,Maruti,2018,500000,40000,Petrol
+Maruti Suzuki Dzire VXI,Maruti,2018,600000,35000,Petrol
+Maruti Suzuki Dzire ZXI,Maruti,2019,700000,22000,Petrol
+Honda City VX,Honda,2018,1100000,30000,Petrol
+Honda City SV,Honda,2017,950000,40000,Petrol
+Honda City CVT,Honda,2019,1300000,20000,Petrol
+Honda Amaze S,Honda,2018,550000,45000,Petrol
+Honda Amaze VX,Honda,2019,700000,28000,Petrol
+Toyota Innova Crysta ZX,Toyota,2019,2000000,25000,Diesel
+Toyota Innova Crysta GX,Toyota,2018,1700000,35000,Diesel
+Toyota Fortuner Legender,Toyota,2020,3500000,12000,Diesel
+Mahindra Thar LX,Mahindra,2020,1500000,8000,Petrol
+Mahindra Thar AX,Mahindra,2019,1350000,15000,Petrol
+Tata Nexon XM,Tata,2019,800000,22000,Petrol
+Tata Nexon XZ,Tata,2020,1100000,15000,Petrol
+Tata Harrier XZ,Tata,2019,1400000,18000,Diesel
+Tata Harrier XT,Tata,2020,1600000,12000,Diesel
+Tata Altroz XZ,Tata,2020,800000,15000,Petrol
+Tata Altroz XM,Tata,2019,700000,20000,Petrol
+Hyundai Creta SX,Hyundai,2020,1350000,15000,Petrol
+Hyundai Creta EX,Hyundai,2019,1150000,20000,Diesel
+Hyundai Venue SX,Hyundai,2020,1000000,12000,Petrol
+Hyundai Venue S,Hyundai,2019,800000,22000,Petrol
+Maruti Suzuki Vitara Brezza ZDi,Maruti,2019,900000,25000,Diesel
+Maruti Suzuki Vitara Brezza VDi,Maruti,2018,800000,30000,Diesel
+Kia Seltos HTX,Kia,2020,1300000,15000,Petrol
+Kia Seltos HTK,Kia,2019,1100000,20000,Petrol
+MG Hector Sharp,MG,2020,1700000,15000,Petrol
+MG Hector Super,MG,2019,1500000,22000,Petrol
+Nissan Magnite,Nissan,2020,750000,12000,Petrol
+Nissan Kicks,Nissan,2019,1000000,20000,Petrol
+Nissan Terrano,Nissan,2017,800000,50000,Diesel
+Nissan Sunny,Nissan,2015,400000,80000,Petrol
+Nissan Micra,Nissan,2014,300000,90000,Petrol
+Nissan Evalia,Nissan,2013,400000,100000,Diesel
+Renault KWID Climber,Renault,2019,420000,22000,Petrol
+Renault Duster RXZ,Renault,2018,800000,40000,Diesel
+Volkswagen Polo GT,Volkswagen,2018,750000,30000,Petrol
+Volkswagen Vento Highline,Volkswagen,2017,750000,50000,Petrol
+Skoda Octavia L K,Skoda,2018,1600000,30000,Petrol
+Skoda Superb L K,Skoda,2019,2700000,20000,Petrol
+Toyota Camry Hybrid,Toyota,2019,3000000,18000,Petrol
+Toyota Prius,Toyota,2017,1800000,40000,Hybrid
+Toyota Prius,Toyota,2018,2000000,30000,Hybrid
+Honda City i-VTEC,Honda,2018,1050000,30000,Petrol
+Honda City i-DTEC,Honda,2017,1000000,40000,Diesel
+Mahindra XUV300 W8,Mahindra,2019,1000000,22000,Diesel
+Mahindra XUV300 W6,Mahindra,2018,900000,30000,Petrol
+Mahindra Marazzo M6,Mahindra,2019,1100000,25000,Diesel
+Mahindra Marazzo M4,Mahindra,2018,1000000,35000,Diesel
+Tata Hexa XT,Tata,2018,1300000,50000,Diesel
+Tata Hexa XE,Tata,2017,1100000,70000,Diesel
+Renault Captur Platine,Renault,2019,1050000,22000,Petrol
+Renault Triber RXZ,Renault,2020,700000,15000,Petrol
+Hyundai Tucson GL,Hyundai,2019,2300000,22000,Diesel
+Hyundai Tucson GLS,Hyundai,2018,2100000,30000,Diesel
+Hyundai Elantra SX,Hyundai,2019,1700000,25000,Petrol
+Hyundai Elantra S,Hyundai,2018,1550000,35000,Petrol
+BMW 3 Series Sport Line,BMW,2019,3600000,20000,Petrol
+BMW 3 Series Luxury Line,BMW,2020,4000000,15000,Petrol
+Mercedes-Benz C-Class C200,Mercedes,2019,4200000,15000,Petrol
+Mercedes-Benz C-Class C220d,Mercedes,2018,4000000,25000,Diesel
+Audi A4 Premium,Audi,2019,3800000,18000,Petrol
+Audi A4 Technology,Audi,2018,3600000,22000,Petrol
+Volvo S60,Volvo,2017,2800000,35000,Petrol
+Volvo V40,Volvo,2016,2200000,50000,Petrol
+Jaguar XF Pure,Jaguar,2018,3600000,30000,Petrol
+Jaguar XE Pure,Jaguar,2019,3400000,22000,Petrol
+Lexus NX,Lexus,2018,5000000,25000,Petrol
+Land Rover Discovery,Land Rover,2018,6500000,30000,Diesel
+Range Rover Velar,Land Rover,2019,7500000,20000,Diesel
+Porsche Cayenne Turbo,Porsche,2019,12000000,10000,Petrol
+Porsche Macan S,Porsche,2018,7500000,18000,Petrol
+Ferrari Roma,Ferrari,2020,40000000,2000,Petrol
+Lamborghini Urus,Lamborghini,2019,30000000,8000,Petrol
+Aston Martin DB11,Aston Martin,2018,18000000,12000,Petrol
+Bentley Bentayga,Bentley,2019,25000000,10000,Petrol
+Rolls-Royce Cullinan,Rolls-Royce,2019,35000000,5000,Petrol
+Maruti Suzuki Swift Dzire Tour,Maruti,2017,450000,60000,Petrol
+Maruti Suzuki Ertiga Tour,Maruti,2018,750000,45000,Petrol
+Toyota Innova Touring Sport,Toyota,2019,2000000,28000,Diesel
+Tata Winger Platinum,Tata,2018,900000,55000,Diesel
+Force Motors Urban 1,Force,2016,700000,80000,Diesel
+Mahindra Supro Maxitruck,Mahindra,2017,350000,100000,Diesel
+Ashok Leyland Dost,Ashok Leyland,2016,400000,90000,Diesel
+Mahindra Bolero Pickup,Mahindra,2017,500000,80000,Diesel
+Tata Ace Gold,Tata,2018,350000,80000,Diesel
+Mahindra Jeeto,Mahindra,2017,250000,90000,Diesel
+Piaggio Ape,Piaggio,2016,200000,100000,Petrol
+Bajaj Maxima,Bajaj,2016,180000,100000,Diesel
+Maruti Suzuki Omni Cargo,Maruti,2015,150000,120000,Petrol
+Tata Magic Iris,Tata,2016,200000,100000,Petrol
+Mahindra Alfa,Mahindra,2016,180000,100000,Petrol
+Atul Auto Atul Shakti,Atul Auto,2017,150000,100000,Petrol
+Kinetic Safar,Kinetic,2015,120000,120000,Petrol
+TVS King,TVS,2017,130000,110000,Petrol
+Hero Maestro,Hero,2016,50000,100000,Petrol
+Honda Activa,Honda,2017,50000,80000,Petrol
+Suzuki Access,Suzuki,2016,45000,90000,Petrol
+Yamaha Fascino,Yamaha,2017,50000,80000,Petrol
+Vespa VX,Vespa,2016,55000,85000,Petrol
+Aprilia SR 150,Aprilia,2017,70000,75000,Petrol
+Royal Enfield Classic 350,Royal Enfield,2017,120000,60000,Petrol
+Royal Enfield Bullet 350,Royal Enfield,2016,100000,70000,Petrol
+Bajaj Pulsar,Bajaj,2016,60000,80000,Petrol
+KTM Duke 200,KTM,2017,120000,50000,Petrol
+KTM RC 200,KTM,2018,140000,40000,Petrol
+Harley-Davidson Street 750,Harley-Davidson,2017,450000,30000,Petrol
+Harley-Davidson Iron 883,Harley-Davidson,2018,650000,20000,Petrol
+Triumph Bonneville,Triumph,2017,700000,25000,Petrol
+Ducati Scrambler,Ducati,2018,800000,20000,Petrol
+BMW G 310 R,BMW,2018,250000,25000,Petrol
+BMW G 310 GS,BMW,2019,300000,18000,Petrol
+Suzuki V-Strom 650,Suzuki,2017,650000,30000,Petrol
+Suzuki Hayabusa,Suzuki,2015,1100000,25000,Petrol
+Kawasaki Ninja 650,Kawasaki,2018,550000,20000,Petrol
+Kawasaki Z650,Kawasaki,2019,550000,15000,Petrol
+Yamaha R15,Yamaha,2018,150000,30000,Petrol
+Yamaha FZ,Yamaha,2017,100000,40000,Petrol
+Honda CB Shine,Honda,2017,55000,50000,Petrol
+Honda CB Unicorn,Honda,2016,60000,55000,Petrol
+Bajaj Avenger,Bajaj,2017,70000,45000,Petrol
+Suzuki Gixxer,Suzuki,2017,85000,40000,Petrol
+TVS Apache,TVS,2017,80000,40000,Petrol
+Honda CB Hornet,Honda,2017,90000,40000,Petrol
+Honda CBR,Honda,2018,150000,30000,Petrol
+Hero Splendor,Hero,2016,40000,70000,Petrol
+Hero Passion,Hero,2016,40000,70000,Petrol
+Bajaj Platina,Bajaj,2016,35000,70000,Petrol
+Hero Glamour,Hero,2016,50000,60000,Petrol
+Suzuki Intruder,Suzuki,2018,95000,30000,Petrol
+Mahindra Centuro,Mahindra,2016,45000,60000,Petrol
+Royal Enfield Himalayan,Royal Enfield,2018,200000,25000,Petrol
+Royal Enfield Interceptor,Royal Enfield,2019,250000,15000,Petrol
+Benelli TNT,Benelli,2018,250000,20000,Petrol
+Indian Scout,Indian,2018,1200000,15000,Petrol
+Harley-Davidson Forty Eight,Harley-Davidson,2018,850000,15000,Petrol
+Triumph Tiger,Triumph,2018,1100000,20000,Petrol
+Ducati Monster,Ducati,2018,1100000,18000,Petrol
+MV Agusta Brutale,MV Agusta,2018,1500000,12000,Petrol
+Aprilia Tuono,Aprilia,2018,1300000,15000,Petrol
+KTM RC 390,KTM,2018,250000,20000,Petrol
+KTM Duke 390,KTM,2019,280000,15000,Petrol
+Yamaha MT-15,Yamaha,2019,150000,20000,Petrol
+Yamaha FZS,Yamaha,2018,110000,30000,Petrol
+Honda X-Blade,Honda,2018,90000,35000,Petrol
+Suzuki Gixxer SF,Suzuki,2018,95000,30000,Petrol
+Bajaj Pulsar NS,Bajaj,2018,100000,30000,Petrol
+TVS Apache RTR,TVS,2018,95000,30000,Petrol
+Hero Xpulse,Hero,2019,120000,20000,Petrol
+Royal Enfield Meteor,Royal Enfield,2020,200000,10000,Petrol
+Triumph Street Triple,Triumph,2018,900000,18000,Petrol
+Ducati SuperSport,Ducati,2018,1300000,15000,Petrol
+BMW S 1000 RR,BMW,2018,2000000,12000,Petrol
+Kawasaki Ninja ZX-10R,Kawasaki,2018,1500000,15000,Petrol
+Honda CBR 1000RR,Honda,2018,1800000,12000,Petrol
+Suzuki GSX-R1000,Suzuki,2018,1600000,15000,Petrol
+Aprilia RSV4,Aprilia,2018,2000000,12000,Petrol
+Yamaha YZF-R1,Yamaha,2018,1800000,12000,Petrol
+Ducati Panigale,Ducati,2018,2200000,10000,Petrol
+Kawasaki Versys 650,Kawasaki,2018,700000,20000,Petrol
+Honda Africa Twin,Honda,2018,1500000,15000,Petrol
+BMW R 1250 GS,BMW,2018,1900000,15000,Petrol
+Triumph Bonneville Bobber,Triumph,2018,1000000,15000,Petrol
+Harley-Davidson Road King,Harley-Davidson,2018,2200000,12000,Petrol
+Indian Chieftain,Indian,2018,2800000,10000,Petrol
+Vespa Primavera,Vespa,2018,95000,25000,Petrol
+Aprilia SRV 850,Aprilia,2018,1200000,15000,Petrol
+Piaggio Vespa,Piaggio,2017,80000,30000,Petrol
+Suzuki Burgman,Suzuki,2018,75000,30000,Petrol
+Honda PCX,Honda,2018,100000,25000,Petrol
+Yamaha NMAX,Yamaha,2018,110000,25000,Petrol
+Hero Destini,Hero,2018,55000,40000,Petrol
+TVS Ntorq,TVS,2018,65000,35000,Petrol
+Honda Grazia,Honda,2018,60000,35000,Petrol
+Suzuki Let,Suzuki,2016,35000,60000,Petrol
+Hero Maestro Edge,Hero,2017,50000,50000,Petrol
+Honda Dio,Honda,2017,45000,55000,Petrol
+TVS Scooty Pep,TVS,2016,35000,60000,Petrol
+Mahindra Gusto,Mahindra,2016,40000,60000,Petrol
+Mahindra Rodeo,Mahindra,2016,40000,60000,Petrol
+Hero Pleasure,Hero,2016,35000,60000,Petrol
+Bajaj Kristal,Bajaj,2015,30000,70000,Petrol
+Kinetic Blaze,Kinetic,2014,25000,80000,Petrol
+Kinetic Zing,Kinetic,2014,25000,80000,Petrol
+LML Freedom,LML,2013,25000,90000,Petrol
+LML Adreno,LML,2012,22000,100000,Petrol
+LML Star,LML,2011,20000,100000,Petrol
+Mahindra Duro,Mahindra,2015,35000,70000,Petrol
+Mahindra Centuro Rockstar,Mahindra,2017,50000,50000,Petrol
+Royal Enfield Thunderbird,Royal Enfield,2015,120000,70000,Petrol
+Royal Enfield Machismo,Royal Enfield,2014,100000,80000,Petrol
+Royal Enfield Electra,Royal Enfield,2013,90000,90000,Petrol
+Royal Enfield Standard,Royal Enfield,2012,80000,100000,Petrol
+Bajaj Avenger Cruise,Bajaj,2017,80000,50000,Petrol
+Bajaj Pulsar RS,Bajaj,2018,130000,30000,Petrol
+Bajaj Dominar,Bajaj,2018,160000,25000,Petrol
+KTM Duke 250,KTM,2018,200000,20000,Petrol
+KTM RC 125,KTM,2018,130000,25000,Petrol
+Honda CB200X,Honda,2020,150000,12000,Petrol
+Hero Splendor Plus,Hero,2018,50000,50000,Petrol
+Hero HF Deluxe,Hero,2018,45000,50000,Petrol
+Hero Passion Pro,Hero,2017,50000,55000,Petrol
+Hero Glamour 125,Hero,2018,60000,40000,Petrol
+Bajaj Platina 110,Bajaj,2018,40000,50000,Petrol
+Bajaj CT 100,Bajaj,2017,30000,60000,Petrol
+TVS Star City,TVS,2017,40000,60000,Petrol
+TVS Sport,TVS,2017,35000,60000,Petrol
+Suzuki Hayate,Suzuki,2016,30000,70000,Petrol
+Honda Livo,Honda,2017,50000,50000,Petrol
+Honda CD 110 Dream,Honda,2018,50000,50000,Petrol
+Yamaha Saluto,Yamaha,2017,50000,50000,Petrol
+Yamaha Crux,Yamaha,2015,35000,70000,Petrol
+Mahindra Centuro N1,Mahindra,2016,40000,60000,Petrol
+Mahindra Pantero,Mahindra,2015,35000,70000,Petrol
+Suzuki Samurai,Suzuki,2014,25000,80000,Petrol
+Hero Honda CBZ,Hero Honda,2013,30000,80000,Petrol
+Hero Honda Glamour,Hero Honda,2013,30000,80000,Petrol
+Hero Honda Passion,Hero Honda,2012,25000,90000,Petrol
+Hero Honda Splendor,Hero Honda,2012,25000,90000,Petrol
+Hero Honda CD Dawn,Hero Honda,2011,22000,100000,Petrol
+Hero Honda CD Deluxe,Hero Honda,2011,22000,100000,Petrol
+Bajaj Boxer,Bajaj,2010,20000,100000,Petrol
+Bajaj Caliber,Bajaj,2009,18000,100000,Petrol
+Bajaj Wind,Bajaj,2010,18000,100000,Petrol
+Bajaj XCD,Bajaj,2011,22000,90000,Petrol
+Bajaj Discover,Bajaj,2013,28000,80000,Petrol
+Bajaj V,Bajaj,2017,45000,50000,Petrol
+Honda Livo DX,Honda,2017,50000,50000,Petrol
+Honda CB Trigger,Honda,2015,50000,60000,Petrol
+Honda CB Unicorn 160,Honda,2017,75000,40000,Petrol
+Honda CB Shine SP,Honda,2017,55000,50000,Petrol
+Honda Dream Yuga,Honda,2015,35000,70000,Petrol
+Honda Dream Neo,Honda,2015,32000,70000,Petrol
+Honda Activa 4G,Honda,2017,55000,50000,Petrol
+Honda Activa 5G,Honda,2018,60000,40000,Petrol
+Honda Activa 6G,Honda,2020,70000,15000,Petrol
+Honda Dio 110,Honda,2018,55000,40000,Petrol
+Honda Aviator,Honda,2016,40000,60000,Petrol
+Suzuki Swish,Suzuki,2015,35000,70000,Petrol
+Suzuki Zillion,Suzuki,2014,30000,80000,Petrol
+Suzuki Heat,Suzuki,2013,25000,80000,Petrol
+Suzuki Zeus,Suzuki,2012,22000,90000,Petrol
+Suzuki Fiero,Suzuki,2011,20000,100000,Petrol
+Suzuki Max 100,Suzuki,2010,18000,100000,Petrol
+Suzuki M50,Suzuki,2010,18000,100000,Petrol
+Suzuki AX100,Suzuki,2009,15000,100000,Petrol
+Suzuki Shogun,Suzuki,2009,15000,100000,Petrol
+TVS Flame,TVS,2012,22000,90000,Petrol
+TVS Max 100,TVS,2010,18000,100000,Petrol
+TVS Star,TVS,2011,20000,100000,Petrol
+TVS Victor,TVS,2013,25000,80000,Petrol
+TVS HLX 125,TVS,2017,40000,50000,Petrol
+TVS Radeon,TVS,2018,45000,50000,Petrol
+TVS Stryker,TVS,2015,30000,70000,Petrol
+TVS Phoenix,TVS,2014,28000,80000,Petrol
+Mahindra Flyte,Mahindra,2013,25000,80000,Petrol
+Mahindra Kineo,Mahindra,2012,22000,90000,Petrol
+Mahindra Rodeo RZ,Mahindra,2014,30000,70000,Petrol
+Mahindra Duro DZ,Mahindra,2015,35000,70000,Petrol
+Kinetic Honda,Kinetic Honda,2010,20000,100000,Petrol
+Kinetic Challenger,Kinetic,2009,18000,100000,Petrol
+Kinetic Sym,Kinetic,2009,18000,100000,Petrol
+Kinetic 4S,Kinetic,2010,20000,100000,Petrol
+Kinetic Aquila,Kinetic,2012,22000,90000,Petrol
+Kinetic Marvel,Kinetic,2013,25000,80000,Petrol
+Kinetic Nova,Kinetic,2013,25000,80000,Petrol
+LML NV,LML,2011,20000,100000,Petrol
+LML Bead,LML,2010,18000,100000,Petrol
+LML Energy,LML,2010,18000,100000,Petrol
+LML Supremo,LML,2009,15000,100000,Petrol
+LML Freedom DX,LML,2012,22000,90000,Petrol
+Hero Electric Optima,Hero Electric,2018,50000,30000,Electric
+Hero Electric Photon,Hero Electric,2018,55000,30000,Electric
+Hero Electric Flash,Hero Electric,2017,40000,40000,Electric
+Hero Electric NYX,Hero Electric,2019,60000,20000,Electric
+Ather 450,Ather,2019,130000,10000,Electric
+Bajaj Chetak,Bajaj,2020,120000,5000,Electric
+Revolt RV400,Revolt,2019,110000,10000,Electric
+Okinawa iPraise,Okinawa,2019,80000,15000,Electric
+Ampere Magnus,Ampere,2018,50000,25000,Electric
+Avon E Plus,Avon,2017,40000,30000,Electric
+Hero Electric Cruz,Hero Electric,2017,35000,40000,Electric
+Yo Smart,Yo,2017,40000,30000,Electric
+Bounce Infinity,Bounce,2020,50000,5000,Electric
+Tork Kratos,Tork,2020,130000,5000,Electric
+Aprilia RS 660,Aprilia,2020,1300000,5000,Petrol
+Triumph Trident 660,Triumph,2020,850000,5000,Petrol
+Harley-Davidson Pan America,Harley-Davidson,2020,2200000,5000,Petrol
+BMW M 1000 RR,BMW,2020,3000000,3000,Petrol
+Ducati Streetfighter V4,Ducati,2020,2500000,5000,Petrol
+Kawasaki Ninja 1000SX,Kawasaki,2020,1300000,5000,Petrol
+Yamaha MT-09,Yamaha,2020,1100000,5000,Petrol
+Honda CB650R,Honda,2020,900000,5000,Petrol
+Suzuki Katana,Suzuki,2020,1500000,5000,Petrol
+Triumph Scrambler 1200,Triumph,2020,1500000,5000,Petrol
+Harley-Davidson Sportster S,Harley-Davidson,2020,1600000,5000,Petrol
+Indian FTR 1200,Indian,2020,1800000,5000,Petrol
+Ducati Multistrada V4,Ducati,2020,2500000,5000,Petrol
+BMW R 1250 RT,BMW,2020,2200000,5000,Petrol
+KTM 1290 Super Adventure,KTM,2020,2500000,5000,Petrol
+Vespa Elettrica,Vespa,2020,110000,5000,Electric
+BMW C 400 GT,BMW,2020,900000,5000,Petrol
+Yamaha TMAX,Yamaha,2020,1200000,5000,Petrol
+Honda Forza 350,Honda,2020,650000,5000,Petrol
+Suzuki Burgman 400,Suzuki,2020,700000,5000,Petrol
+Kymco AK 550,Kymco,2020,1100000,5000,Petrol
+Aprilia Tuareg 660,Aprilia,2020,1300000,5000,Petrol
+Triumph Tiger 900,Triumph,2020,1500000,5000,Petrol
+Harley-Davidson Pan America 1250,Harley-Davidson,2020,2300000,5000,Petrol
+BMW F 900 R,BMW,2020,1100000,5000,Petrol
+Ducati Monster 937,Ducati,2020,1200000,5000,Petrol
+Kawasaki Z900,Kawasaki,2020,1100000,5000,Petrol
+Yamaha Tracer 9,Yamaha,2020,1300000,5000,Petrol
+Honda CB1000R,Honda,2020,1400000,5000,Petrol
+Suzuki GSX-S1000,Suzuki,2020,1300000,5000,Petrol
+Triumph Speed Triple 1200 RS,Triumph,2020,2000000,5000,Petrol
+Harley-Davidson Fat Boy 114,
