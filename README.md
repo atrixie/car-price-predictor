@@ -1,24 +1,38 @@
-Project: Smart Car Price Predictor
+## Application Preview
 
-Algorithms Tested:
-- Linear Regression
-- Random Forest
-- Gradient Boosting
-- XGBoost
+### Home Page
 
-Best Model:
-Gradient Boosting Regressor
+![Home Page](images/homepage.png)
 
-Test R² Score:
-0.807
+### Prediction Result
 
-Cross Validation:
-5-Fold Cross Validation
+![Prediction](images/prediction.png)
 
-Technologies:
-Python
-Pandas
-Scikit-Learn
-Flask
-HTML
-CSS
+
+
+
+
+
+
+# 🚗 Car Price Predictor
+
+Machine Learning Internship Project
+
+A web application that predicts used car prices using Gradient Boosting Regression.
+
+## Features
+
+- Data Cleaning
+- Feature Engineering
+- Model Comparison
+- Cross Validation
+- Flask Deployment
+- Real-Time Prediction
+
+## Accuracy
+
+R² Score: 80.7%
+
+## Tech Stack
+
+Python • Pandas • NumPy • Scikit-Learn • Flask • HTML • CSS • JavaScript
